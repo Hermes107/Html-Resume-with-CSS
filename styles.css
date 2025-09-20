@@ -1,0 +1,122 @@
+header {
+    position: fixed;
+    background-color: #fcb61a;
+    width: 100%;
+    height: 200px;
+    font-size: 30px;
+    text-align: center;
+    line-height: 6;
+    color: black;
+    font-weight: bold;
+    padding-left: 30px;
+}
+
+
+.navbar {  
+    margin-bottom: -15px;
+    background: #ffe0e5;
+      background-image: url('chili3.jpg');
+  background-size: 800px; 
+  background-position: center;
+  background-repeat: no-repeat; 
+  height: 150px;
+  width: 100%; 
+}
+
+nav li {
+    display: inline;
+    margin-left: 10px;
+}
+
+
+
+footer {
+    clear: both;
+    background-color: #edd08f;
+    height: 17px;
+    width: 100%;
+    font-weight: bold;
+    margin-top: 98px;
+}
+.site-footer {
+    background-image: url("melodyf.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 20px;
+    color: black;
+}
+body {
+    background-color: #ffe0e5;
+    margin: 0.005px;
+    letter-spacing: 0.05px;
+}
+
+.lightlink{
+     color:#d600b5;
+    text-decoration: none;
+    
+}
+
+a:link, a:visited {color: #640090; text-decoration:none;
+}
+a:hover {background-color: #a8a2f4; 
+}
+a:active {color: #900042; text-decoration:none;
+}
+ul { list-style-type: "🐾";
+    padding-left: 50px;
+     font-family: "Epunda Sans", system-ui;}
+
+
+p {
+    padding-left: 30px;
+    font-family: "Epunda Sans", system-ui;
+}
+
+.title{   
+    padding-top: 40px;
+    padding-left: 20px;
+    font-size: 40px;
+    font-family: "Epunda Sans", system-ui;
+    color: #131027;
+}
+h1 {
+    padding-top: 20px;
+    padding-left: 30px;
+    font-family: "Epunda Sans", system-ui;
+    color: #231d42;
+}
+
+h3 {
+    text-align: left;
+    font-size: 24px;
+    padding-left: 30px;
+     font-family: "Epunda Sans", system-ui;
+    color: #17132e;
+}
+h2 {
+    text-align: left;
+    font-size: 35px;
+    color: #1b0e20;
+    font-weight: bolder;
+    padding-left: 30px;
+     font-family: "Epunda Sans", system-ui;
+}
+h4 {
+    padding-left: 30px;
+     font-family: "Epunda Sans", system-ui;
+}
+
+img {
+    padding-left: 30px;
+}
+
+
+/*padding happens on inside of space regardles of borders 
+ * outside the box is margin 
+ * a lot fo time will look the same if no border
+ *  visible on container but will have issues with bootstrap when begin manipulating 
+ * space between things and get wrapping bc changed margin instead of padding
+ * using wrong one will not give validator error 
+ * written correctly just right property in wrong place 
